@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ob-Havo Ma'lumotlari</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts (Klassik va chiroyli shrift) -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="weather-card">
+    <div class="search-box">
+      <input type="text" id="city-input" placeholder="Shahar nomini kiriting..." value="Toshkent">
+      <button id="search-btn">Qidirish</button>
+    </div>
+
+    <div class="weather-info">
+      <h2 id="city-name">Toshkent, UZ</h2>
+      <p id="date">Chorshanba, 11-Noyabr</p>
+      
+      <div class="main-details">
+        <img id="weather-icon" src="https://openweathermap.org/img/wn/01d@2x.png" alt="Ob-havo belgisi">
+        <h1 id="temperature">--°C</h1>
+      </div>
+
+      <p id="description">Ochiq osmon</p>
+
+      <div class="extra-details">
+        <div class="detail-item">
+          <span class="label">Namlik:</span>
+          <span id="humidity" class="value">--%</span>
+        </div>
+        <div class="divider"></div>
+        <div class="detail-item">
+          <span class="label">Shamol:</span>
+          <span id="wind-speed" class="value">-- m/s</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
